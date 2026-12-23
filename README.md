@@ -10,8 +10,8 @@ Student assistant, [Leibniz Centre for Agricultural Landscape Research (ZALF)](h
 
 #### Earlier
 
-- **[Post-fire vegetation recovery in Portugal](https://github.com/krausechristopher/wildfire-vegetation-recovery):** 64 fires, Landsat and Random Forest. Burn severity alone barely predicts how forests recover.
-- **[kNDVI forecasting](https://github.com/krausechristopher/kndvi-prediction-lightgbm):** a LightGBM residual model on the Earth System Data Cube, top 5 in a course challenge.
+- **[Post-fire vegetation recovery in Portugal](https://github.com/krausechristopher/wildfire-vegetation-recovery):** 64 fires, Landsat and Random Forest. Burn severity alone does not predict how forests recover.
+- **[kNDVI forecasting](https://github.com/krausechristopher/kndvi-prediction-lightgbm):** seasonal baseline plus LightGBM residual model from meteorological drivers, top 5 in a course challenge.
 
 #### Research interests
 
